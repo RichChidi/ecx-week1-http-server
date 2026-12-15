@@ -1,8 +1,8 @@
-#Lightweight Native HTTP Server
+# Lightweight Native HTTP Server
 
-##Built with Node.js native http module.
+## Built with Node.js native http module.
 
-###How to run
+### How to run
 
 Run this in terminal:
 node server.js
